@@ -1,0 +1,160 @@
+{
+    "result": [
+        {
+            "id": "6c1775a6072f7b78696181027917ba6e",
+            "name": "_2e67b8bcf8607aa95582e1d661468049.smilelineconsulting.co.uk",
+            "type": "CNAME",
+            "content": "_d4bcb73fcb742c6b99c534658698bf6b.jkddzztszm.acm-validations.aws",
+            "proxiable": false,
+            "proxied": false,
+            "ttl": 1,
+            "settings": {
+                "flatten_cname": false
+            },
+            "meta": {},
+            "comment": null,
+            "tags": [],
+            "created_on": "2025-12-29T17:00:48.343476Z",
+            "modified_on": "2025-12-29T17:00:48.343476Z"
+        },
+        {
+            "id": "ac2d39d849c37f9d36b9438f5d59d70f",
+            "name": "autodiscover.smilelineconsulting.co.uk",
+            "type": "CNAME",
+            "content": "autodiscover.outlook.com",
+            "proxiable": true,
+            "proxied": false,
+            "ttl": 3600,
+            "settings": {
+                "flatten_cname": false
+            },
+            "meta": {},
+            "comment": null,
+            "tags": [],
+            "created_on": "2025-12-27T15:24:06.34321Z",
+            "modified_on": "2026-01-14T17:14:48.57481Z"
+        },
+        {
+            "id": "354802dd91c688631eb9ba37479b6b74",
+            "name": "email.smilelineconsulting.co.uk",
+            "type": "CNAME",
+            "content": "email.secureserver.net",
+            "proxiable": true,
+            "proxied": false,
+            "ttl": 1,
+            "settings": {
+                "flatten_cname": false
+            },
+            "meta": {},
+            "comment": null,
+            "tags": [],
+            "created_on": "2025-12-27T15:24:20.96046Z",
+            "modified_on": "2025-12-27T15:24:20.96046Z"
+        },
+        {
+            "id": "13df9c98291c0456f43b68729247b2ca",
+            "name": "smilelineconsulting.co.uk",
+            "type": "CNAME",
+            "content": "d1qav5oxn33xon.cloudfront.net",
+            "proxiable": true,
+            "proxied": false,
+            "ttl": 1,
+            "settings": {
+                "flatten_cname": false
+            },
+            "meta": {},
+            "comment": null,
+            "tags": [],
+            "created_on": "2025-12-29T17:01:16.468604Z",
+            "modified_on": "2025-12-29T17:01:16.468604Z"
+        },
+        {
+            "id": "4f212004c5f6ae20b2ff786ee0493ff4",
+            "name": "www.smilelineconsulting.co.uk",
+            "type": "CNAME",
+            "content": "d1qav5oxn33xon.cloudfront.net",
+            "proxiable": true,
+            "proxied": false,
+            "ttl": 1,
+            "settings": {
+                "flatten_cname": false
+            },
+            "meta": {},
+            "comment": null,
+            "tags": [],
+            "created_on": "2025-12-27T13:26:32.29063Z",
+            "modified_on": "2025-12-29T17:01:04.349861Z"
+        },
+        {
+            "id": "e62098394c14a15950010722a261f9b7",
+            "name": "smilelineconsulting.co.uk",
+            "type": "MX",
+            "content": "smilelineconsulting-co-uk.mail.protection.outlook.com",
+            "priority": 0,
+            "proxiable": false,
+            "proxied": false,
+            "ttl": 3600,
+            "settings": {},
+            "meta": {},
+            "comment": null,
+            "tags": [],
+            "created_on": "2025-12-27T15:24:50.449753Z",
+            "modified_on": "2026-01-14T17:13:05.980503Z"
+        },
+        {
+            "id": "5166a4f25a3f4b0e91eb69ceade0e37f",
+            "name": "smilelineconsulting.co.uk",
+            "type": "TXT",
+            "content": "\"v=spf1 include:spf.protection.outlook.com -all\"",
+            "proxiable": false,
+            "proxied": false,
+            "ttl": 3600,
+            "settings": {},
+            "meta": {},
+            "comment": null,
+            "tags": [],
+            "created_on": "2025-12-27T15:23:29.182427Z",
+            "modified_on": "2026-01-14T17:14:25.37798Z"
+        },
+        {
+            "id": "86c694eca139395489b4193ccb6ed9e7",
+            "name": "smilelineconsulting.co.uk",
+            "type": "TXT",
+            "content": "\"MS=ms61768972\"",
+            "proxiable": false,
+            "proxied": false,
+            "ttl": 3600,
+            "settings": {},
+            "meta": {},
+            "comment": null,
+            "tags": [],
+            "created_on": "2026-01-14T16:41:48.42879Z",
+            "modified_on": "2026-01-14T16:41:48.42879Z"
+        },
+        {
+            "id": "10cd89c83e42795fa516bf1e5a89c95d",
+            "name": "smilelineconsulting.co.uk",
+            "type": "TXT",
+            "content": "\"MS=ms73792680\"",
+            "proxiable": false,
+            "proxied": false,
+            "ttl": 1,
+            "settings": {},
+            "meta": {},
+            "comment": null,
+            "tags": [],
+            "created_on": "2025-12-27T15:10:26.99439Z",
+            "modified_on": "2025-12-27T15:10:26.99439Z"
+        }
+    ],
+    "success": true,
+    "errors": [],
+    "messages": [],
+    "result_info": {
+        "page": 1,
+        "per_page": 100,
+        "count": 9,
+        "total_count": 9,
+        "total_pages": 1
+    }
+}
